@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <link rel="shortcut icon" href="profile.png" type="image/x-icon">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        var word="bottle"
+        var count=99
+        while (count>0) {
+            document.write(count + ""+ word +"s<br>")
+            document.write(count +"" +word +"'s<br>")
+            document.write(count +""+ word +"left<br>")
+            var count=count-1 
+        }
+        if (count>=0) {
+            document.write("No more bottles")
+        }
+    </script>
+</body>
+</html>

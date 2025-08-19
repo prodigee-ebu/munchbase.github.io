@@ -1,0 +1,14 @@
+
+Hope you enjoy your new logo, here are the people that
+made your beautiful logo happen :)
+font name: Coda-Heavy
+font link: https://fonts.google.com/specimen/Coda
+font author: Vernon Adams
+font author site: http://sansoxygen.com/
+
+
+icon designer: Live Fish
+icon designer link: /bmomulon
+        
+{"bg-gradient-0":"#288B58","bg-gradient-1":"#1522F1","icon":"#ffffff","font":"#ffffff","slogan":"#ffffff"}
+      
